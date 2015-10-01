@@ -102,3 +102,8 @@ Let's take a look at this dataset. The first six columns correspond to exons. Th
 Above we've seen that exon `uc011agd.3_cds_0_0_chr22_15528159_f` is repeated four times in the above dataset. Thus we can easily compute the number of SNPs per exon by simply counting the number of repetitions of name for each exon. This can be easily done with the **Join, Subtract, and Group -> Group** tool:
 
 ![Group](http://galaxy.psu.edu/galaxy101/group1.png)
+
+choose column 4 by selecting "c4" in **Group by** column. Then click on **Add new Operation** and make sure the interface looks exactly as shown below:
+
+![Group2](http://galaxy.psu.edu/galaxy101/group2.png)
+
