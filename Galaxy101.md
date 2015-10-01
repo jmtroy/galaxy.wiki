@@ -86,10 +86,19 @@ make sure your **Exons** are first and **SNPs** are second and click **Execute**
 
 ![Third history item](http://galaxy.psu.edu/galaxy101/thirdHistoryItem.png)
 
-which will contain the following data:
+which will contain the following data (showing just one row):
 
 `chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528374	15528375	rs567527834	0	-`
+
 `chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528308	15528309	rs200358901	0	-`
+
 `chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528266	15528267	rs545236550	0	-`
+
 `chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528178	15528179	rs200562384	0	-`
-`chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528186	15528187	rs549380368	0	-`
+
+Let's take a look at this dataset. The first six columns correspond to exons. The last six correspond to SNPs. You can see that exon with ID `uc011agd.3_cds_0_0_chr22_15528159_f` contains four SNPs with IDs rs567527834, rs200358901, rs545236550, and rs200562384. 
+
+## 2.1. Counting the number of SNPs per exon
+Above we've seen that exon `uc011agd.3_cds_0_0_chr22_15528159_f` is repeated four times in the above dataset. Thus we can easily compute the number of SNPs per exon by simply counting the number of repetitions of name for each exon. This can be easily done with the **Join, Subtract, and Group -> Group** tool:
+
+![Group](http://galaxy.psu.edu/galaxy101/group1.png)
