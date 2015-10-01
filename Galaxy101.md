@@ -121,4 +121,15 @@ This will generate the fifth history item:
 
 ![Fifth history item](http://galaxy.psu.edu/galaxy101/fifthHistoryItem.png)
 
+and you can now see that the highest number of SNPs per exon is 63. 
+
+## 2.4. Selecting top five
+Now let's select top five exons with the highest number of SNPs. For this we will use **Text Manipulation -> Select First** tool:
+
+![Select first](http://galaxy.psu.edu/galaxy101/selectFirst.png)
+
+
+
+
+
 
