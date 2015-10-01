@@ -17,10 +17,23 @@ Suppose you get the following question: ` Mom (or Dad) ... Which coding exon has
 
 ### 0.0. Getting your display sorted out
 
-To get the most of this tutorial open two browser windows. One you already have (it is this page). To open the other, right click [this link](http://usegalaxy.org) and choose "Open in a New Window" (or something similar depending on your operating system and browser):
+To get the most of this tutorial open two browser windows. One you already have (it is this page). To open the other, **right** click [this link](http://usegalaxy.org) and choose "Open in a New Window" (or something similar depending on your operating system and browser):
 
 ![open in a new window](http://galaxy.psu.edu/galaxy101/newWindow.png)
 
 Then organize your windows as something like this (depending on the size of your monitor you may or may not be able to organize things this way, but you get the idea):
 
 ![Windows side by side](https://galaxyproject.org/galaxy101/twoScreens.png)
+
+### 0.1. Setting up Galaxy account
+Go to the **User** link at the top of Galaxy interface and choose **Register** (unless of course you already have an account):
+
+![register](http://galaxy.psu.edu/galaxy101/register.png)
+
+Then enter your information and you're in!
+
+## 1. Getting data from UCSC
+### 1.0. Getting coding exons
+First thing we will do is to obtain data from UCSC by clicking **Get Data -> UCSC Main**:
+
+![get data from UCSC](http://galaxy.psu.edu/galaxy101/getDataUCSC.png)
