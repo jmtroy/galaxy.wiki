@@ -37,3 +37,7 @@ Then enter your information and you're in!
 First thing we will do is to obtain data from UCSC by clicking **Get Data -> UCSC Main**:
 
 ![get data from UCSC](http://galaxy.psu.edu/galaxy101/getDataUCSC.png)
+
+You will see UCSC Table Browser interface appearing in your browser window:
+
+![UCSC genes](http://galaxy.psu.edu/galaxy101/ucscGenes.png)
