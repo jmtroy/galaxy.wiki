@@ -75,3 +75,9 @@ where you need to make sure that **Whole Gene** is selected ("Whole Gene" here r
 Now we will rename the two history items to "Exons" and "SNPs" by clicking on the Pencil icon adjacent to each item. Also we will rename history to "Galaxy 101 (2015)" (or whatever you want) by clicking on **Unnamed history** so everything looks like this:
 
 ![Rename](http://galaxy.psu.edu/galaxy101/rename.png)
+
+## 2. Finding Exons with the highest number of SNPs
+### 2.0. Joining exons with SNPs
+Let's remind ourselves that our objective was to find which exon contains the most SNPs. This first step in answering this question will be joining exons with SNPs (a fancy word for printing exons and SNPs that overlap side by side). This is done using **Operate on Genomics Intervals -> Join** tool:
+
+![Join](http://galaxy.psu.edu/galaxy101/join.png)
