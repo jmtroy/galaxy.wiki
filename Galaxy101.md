@@ -59,3 +59,11 @@ Now is the time to obtain SNP data. This is done almost exactly the same way. Fi
 but now change **group** to "Variation":
 
 ![Variation](http://galaxy.psu.edu/galaxy101/variation.png)
+
+so that the whole page looks like this:
+
+![UCSC SNPs](http://galaxy.psu.edu/galaxy101/ucscSNPs.png)
+
+click get output and you should see this:
+
+![UCSC SNPs 2](http://galaxy.psu.edu/galaxy101/ucscSNPs2.png)
