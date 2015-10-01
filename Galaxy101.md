@@ -22,3 +22,5 @@ To get the most of this tutorial open two browser windows. One you already have 
 ![open in a new window](http://galaxy.psu.edu/galaxy101/newWindow.png)
 
 Then organize your windows as something like this (depending on the size of your monitor you may or may not be able to organize things this way, but you get the idea):
+
+![Windows side by side](https://galaxyproject.org/galaxy101/twoScreens.png)
