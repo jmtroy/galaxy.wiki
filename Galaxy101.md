@@ -108,8 +108,7 @@ choose column 4 by selecting "c4" in **Group by** column. Then click on **Add ne
 ![Group2](http://galaxy.psu.edu/galaxy101/group2.png)
 
 click **Execute**. Your history will look like this:
-![Fourth history item](http://galaxy.psu.edu/galaxy101/fourthHistoryItem.png)
-![Fifth history item](http://galaxy.psu.edu/galaxy101/fifthHistoryItem.png)
+![Fourth history item](http://galaxy.psu.edu/galaxy101/fourthHistoryItem.png
 
 if you look at the above image you will see that the result of grouping (dataset #4) contains two columns. This first contains the exon name while the second shows the number of times this name has been repeated in dataset #3. 
 
@@ -120,6 +119,6 @@ To see which exon has the highest number of SNPs we can simply sort the dataset 
 
 This will generate the fifth history item:
 
-http://galaxy.psu.edu/galaxy101/fifthHistoryItem.png
+![Fifth history item](http://galaxy.psu.edu/galaxy101/fifthHistoryItem.png)
 
 
