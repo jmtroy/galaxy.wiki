@@ -11,7 +11,7 @@ In this very simple example we will introduce you to bare basics of Galaxy:
 
 ## What are we trying to do?
 
-Suppose you get the following question: ` Mom (or Dad) ... Which coding exon has the highest number of single nucleotide polymorphisms on chromosome 22?`.  You think to yourself "Wow! This is a simple question ... I know exactly where the data is (at UCSC) but how do I actually compute this?" The truth is, there is really no straightforward way of answering this question in a time frame comparable to the attention span of a 7-year-old. Well ... actually there is and it is called Galaxy. So let's try it...
+Suppose you get the following question: ` Mom (or Dad) ... Which coding exon has the highest number of single nucleotide polymorphisms on chrom  0osome 22?`.  You think to yourself "Wow! This is a simple question ... I know exactly where the data is (at UCSC) but how do I actually compute this?" The truth is, there is really no straightforward way of answering this question in a time frame comparable to the attention span of a 7-year-old. Well ... actually there is and it is called Galaxy. So let's try it...
 
 ## 0. Organizing your windows and setting up Galaxy account
 
@@ -85,3 +85,11 @@ Let's remind ourselves that our objective was to find which exon contains the mo
 make sure your **Exons** are first and **SNPs** are second and click **Execute**. You will get the third history item:
 
 ![Third history item](http://galaxy.psu.edu/galaxy101/thirdHistoryItem.png)
+
+which will contain the following data:
+
+`chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528374	15528375	rs567527834	0	-`
+`chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528308	15528309	rs200358901	0	-`
+`chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528266	15528267	rs545236550	0	-`
+`chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528178	15528179	rs200562384	0	-`
+`chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528186	15528187	rs549380368	0	-`
