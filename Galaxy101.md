@@ -48,3 +48,5 @@ Make sure that your settings are exactly the same as shown on the screen (in par
 
 here make sure **Create one BED record per:** is set to "Coding Exons" and click **Send Query to Galaxy** button. After this you will see your first History Item in Galaxy's right pane. It will go through gray (preparing) and yellow (running) states to become green:
 
+![First history item](http://galaxy.psu.edu/galaxy101/firstHistoryItem.png)
+
