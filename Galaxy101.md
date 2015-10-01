@@ -132,6 +132,16 @@ Clicking **Execute** will produce the sixth history item that will contain just 
 
 ![Sixth history item](http://galaxy.psu.edu/galaxy101/sixthHistoryItem.png)
 
+## 2.5. Recovering exon info and displaying data in genome browsers
+Now we know that in this dataset the five top exons contain between 26 and 63 SNPs. But what else can we learn about these? To know more we need to get back the positional information (coordinates) of these exons. This information was lost at the grouping step and now all we have is just two columns. To get coordinates back we will match the names of exons in dataset #6 (column 1) against names of the exons in the original dataset #1 (column 4). This can be done with **Join, Subtract and Group -> Compare two Queries** tool (note the settings of the tool in the middle pane):
+
+![Compare](http://galaxy.psu.edu/galaxy101/compare.png)
+
+this adds the seventh dataset to the history:
+
+
+
+
 
 
 
