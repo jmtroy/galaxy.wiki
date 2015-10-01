@@ -67,3 +67,11 @@ so that the whole page looks like this:
 click get output and you should see this:
 
 ![UCSC SNPs 2](http://galaxy.psu.edu/galaxy101/ucscSNPs2.png)
+
+where you need to make sure that **Whole Gene** is selected ("Whole Gene" here really means "Whole Feature") and click **Send Query to Galaxy** button. You will get your second item in the history:
+
+![Second history item](http://galaxy.psu.edu/galaxy101/secondHistoryItem.png)
+
+Now we will rename the two history items to "Exons" and "SNPs" by clicking on the Pencil icon adjacent to each item. Also we will rename history to "Galaxy 101 (2015)" (or whatever you want) by clicking on **Unnamed history** so everything looks like this:
+
+![Rename](http://galaxy.psu.edu/galaxy101/rename.png)
