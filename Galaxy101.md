@@ -107,3 +107,7 @@ choose column 4 by selecting "c4" in **Group by** column. Then click on **Add ne
 
 ![Group2](http://galaxy.psu.edu/galaxy101/group2.png)
 
+click **Execute**. Your history will look like this:
+
+![Fifth history item](http://galaxy.psu.edu/galaxy101/fifthHistoryItem.png)
+
