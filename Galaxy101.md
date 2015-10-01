@@ -81,3 +81,7 @@ Now we will rename the two history items to "Exons" and "SNPs" by clicking on th
 Let's remind ourselves that our objective was to find which exon contains the most SNPs. This first step in answering this question will be joining exons with SNPs (a fancy word for printing exons and SNPs that overlap side by side). This is done using **Operate on Genomics Intervals -> Join** tool:
 
 ![Join](http://galaxy.psu.edu/galaxy101/join.png)
+
+make sure your **Exons** are first and **SNPs** are second and click **Execute**. You will get the third history item:
+
+![Third history item](http://galaxy.psu.edu/galaxy101/thirdHistoryItem.png)
