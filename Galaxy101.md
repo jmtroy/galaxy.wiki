@@ -128,6 +128,13 @@ Now let's select top five exons with the highest number of SNPs. For this we wil
 
 ![Select first](http://galaxy.psu.edu/galaxy101/selectFirst.png)
 
+Clicking **Execute** will produce the sixth history item that will contain just five lines:
+
+![Sixth history item](http://galaxy.psu.edu/galaxy101/sixthHistoryItem.png)
+
+
+
+
 
 
 
