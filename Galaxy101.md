@@ -41,3 +41,7 @@ First thing we will do is to obtain data from UCSC by clicking **Get Data -> UCS
 You will see UCSC Table Browser interface appearing in your browser window:
 
 ![UCSC genes](http://galaxy.psu.edu/galaxy101/ucscGenes.png)
+
+Make sure that your settings are exactly the same as shown on the screen (in particular, **position** should be set to "chr22", **output format** should be set to "BED - browser extensible data", and "Galaxy" should be checked within the **Send output to** option). Click **get output** and you will see the next screen:
+
+![UCSC ganes 2](http://galaxy.psu.edu/galaxy101/ucscGenes2.png)
