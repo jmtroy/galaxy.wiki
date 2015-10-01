@@ -50,3 +50,12 @@ here make sure **Create one BED record per:** is set to "Coding Exons" and click
 
 ![First history item](http://galaxy.psu.edu/galaxy101/firstHistoryItem.png)
 
+##1.1. Getting SNPs
+
+Now is the time to obtain SNP data. This is done almost exactly the same way. First thing we will do is to again click on **Get Data -> UCSC Main**:
+
+![get data from UCSC](http://galaxy.psu.edu/galaxy101/getDataUCSC.png)
+
+but now change **group** to "Variation":
+
+![Variation](http://galaxy.psu.edu/galaxy101/variation.png)
