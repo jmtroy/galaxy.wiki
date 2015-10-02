@@ -158,6 +158,13 @@ Histories can be very large, you can have as many histories as you want, and all
 
 ![History detail](http://galaxyproject.org/galaxy101/historyDetail.png)
 
+The ![refresh](http://galaxyproject.org/galaxy101/fa-refresh.png) simply refreshes the history. The ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) button gives you access to myriad of history-specific options:
+
+![History options](http://galaxy.psu.edu/galaxy101/historyOptions.png)
+
+Many of the options here are self-explanatory. If you create a new history, your current history does not disappear. If you would like to list all of your histories just choose Saved Histories and you will see a list of all your histories in the center pane:
+
+![History list](http://galaxy.psu.edu/galaxy101/historyList.png)
 
 
 
