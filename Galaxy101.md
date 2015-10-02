@@ -192,7 +192,13 @@ The center pane will change as shown below and you will be able to choose which 
 
 ![Create workflow](http://galaxy.psu.edu/galaxy101/createWorkflow.png)
 
+once you click **Create Workflow** you will get the following message: "Workflow 'galaxy101-2015' created from current history. You can **edit** or **run** the workflow". 
 
+## 4.1. Opening workflow editor
+
+Let's click **edit** (if you click something else and the message in the center page disappears, you can always access all your workflows including the one you just created using the **Workflow** link on top of Galaxy interface). This will open Galaxy's workflow editor (to get this view I clicked the arrow at the lower left corner of the screen, which collapsed the tool pane of the Galaxy interface). It will allow you to examine and change settings of this workflow as shown below. Note that the box corresponding to the **Select First** tool is selected (highlighted with the blueish border) and you can see parameters of this tool on the right pane. This is how you can view and change parameters of all tools involved in the workflow:
+
+![Workflow editor](http://galaxy.psu.edu/galaxy101/wfEditor.png)
 
 
 
