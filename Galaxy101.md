@@ -154,9 +154,11 @@ In Galaxy your analyses live in histories such as this one:
 
 http://galaxy.psu.edu/galaxy101/seventhHistoryItem.png
 
-Histories can be very large, you can have as many histories as you want, and all history behavior is controlled by the **Options** button on the top of the History pane:
+Histories can be very large, you can have as many histories as you want, and all history behavior is controlled by the ![refresh](http://galaxyproject.org/galaxy101/fa-refresh.png), ![cog](http://galaxyproject.org/galaxy101/fa-cog.png), and ![refresh](http://galaxyproject.org/galaxy101/fa-columns.png) buttons on the top of the History pane:
 
-http://galaxyproject.org/galaxy101/historyDetail.png
+![History detail](http://galaxyproject.org/galaxy101/historyDetail.png)
+
+
 
 
 
