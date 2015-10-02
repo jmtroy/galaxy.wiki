@@ -182,7 +182,16 @@ One of the history options listed above is very special. It allows you to easily
 ### 4.0. Extracting a workflow
 Lets take a look at the history again:
 
-![Seventh history item](http://galaxy.psu.edu/galaxy101/seventhHistoryItem.png)
+![Collapsed history](http://galaxy.psu.edu/galaxy101/historyCollapsed.png)
+
+You can see that this history contains all steps of our analysis. So by building this history we have actually created a complete record of our analysis with Galaxy preserving all parameter settings applied at every step. Wouldn't it be nice to just convert this history into a workflow that we'll be able to execute again and again? This can be done by clicking on the ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) button and selecting **Extract Workflow** option:
+
+http://galaxy.psu.edu/galaxy101/extractWorkflow.png
+
+The center pane will change as shown below and you will be able to choose which steps to include/exclude and how to name the newly created workflow. In this case I named it `galaxy101-2015`:
+
+http://galaxy.psu.edu/galaxy101/createWorkflow.png
+
 
 
 
