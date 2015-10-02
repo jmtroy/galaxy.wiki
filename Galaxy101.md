@@ -141,7 +141,7 @@ this adds the seventh dataset to the history:
 
 ![Seventh history item](http://galaxy.psu.edu/galaxy101/seventhHistoryItem.png)
 
-The best way to learn about these exons is to look at their genomic surrounding. There is really no better way to do this than using genome browsers. Because this analysis was performed on "standard" human genome (`hg38` in this case), you have two choices - [http://genomes.ucsc.edu](UCSC Genome Browser) and [IGV](https://www.broadinstitute.org/igv/):
+The best way to learn about these exons is to look at their genomic surrounding. There is really no better way to do this than using genome browsers. Because this analysis was performed on "standard" human genome (`hg38` in this case), you have two choices - [UCSC Genome Browser](http://genomes.ucsc.edu) and [IGV](https://www.broadinstitute.org/igv/):
 
 
 
