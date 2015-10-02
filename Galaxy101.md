@@ -200,7 +200,18 @@ Let's click **edit** (if you click something else and the message in the center 
 
 ![Workflow editor](http://galaxy.psu.edu/galaxy101/wfEditor.png)
 
+## 4.2. Hiding intermediate steps
+Among multiple things you can do with workflows I will just mention one. When workflow is executed one is usually interested in the final product and not in the intermediate steps. These steps can be hidden by mousing over a small asterisk in the lower right corner of every tool:
 
+![Hide step](http://galaxy.psu.edu/galaxy101/hideStep.png)
+
+Yet there is a catch. In a newly created workflow all steps are hidden by default and the default behavior of Galaxy is that if all steps of a given workflow are hidden, then nothing gets hidden in the history. This may be counterintuitive, but this is done to decrease the amount of clicking if you do want to hide some steps. So in our case if we want to hide all intermediate steps with the exception of the last one we will click that asterisk in last step of the workflow:
+
+![Last step](http://galaxy.psu.edu/galaxy101/lastStep.png)
+
+Once you do this the representation of the workflow in the bottom right corner of the editor will change with the last step becoming orange. This means that this is the only step, which will generate a dataset visible in the history:
+
+![Workflow Overview](http://galaxy.psu.edu/galaxy101/workflowOverview.png)
 
 
 
