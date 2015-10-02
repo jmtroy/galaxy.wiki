@@ -162,10 +162,13 @@ The ![refresh](http://galaxyproject.org/galaxy101/fa-refresh.png) simply refresh
 
 ![History options](http://galaxy.psu.edu/galaxy101/historyOptions.png)
 
-Many of the options here are self-explanatory. If you create a new history, your current history does not disappear. If you would like to list all of your histories just choose Saved Histories and you will see a list of all your histories in the center pane:
+Many of the options here are self-explanatory. If you create a new history, your current history does not disappear. If you would like to list all of your histories just choose **Saved Histories** and you will see a list of all your histories in the center pane:
 
 ![History list](http://galaxy.psu.edu/galaxy101/historyList.png)
 
+Yet there is a better way to look for all your histories. This is what the ![refresh](http://galaxyproject.org/galaxy101/fa-columns.png) button is for. It allows you to browse and move datasets across histories:
+
+![History list](http://galaxyproject.org/galaxy101/multiHistoryView.png)
 
 
 
