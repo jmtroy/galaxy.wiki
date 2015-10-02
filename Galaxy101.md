@@ -174,8 +174,15 @@ Here, the current history is on the left (**Galaxy 101 (2015)**) and your (or mi
 
 ![History list](http://galaxyproject.org/galaxy101/orderingHistories.png)
 
+You can also scroll sideways using trackpad gestures, move datasets across histories by simply clicking and dragging, and search for histories and individual datasets. This interface also allows you to switch to any existing history (i.e., making it current). Click **Done** once you're done.
 
+## 4. Converting histories into workflows
+One of the history options listed above is very special. It allows you to easily convert existing histories into an  analysis workflows. Why would you want to create a workflows out of a history? To redo the analysis again with minimal clicking! 
 
+### 4.0. Extracting a workflow
+Lets take a look at the history again:
+
+![Seventh history item](http://galaxy.psu.edu/galaxy101/seventhHistoryItem.png)
 
 
 
