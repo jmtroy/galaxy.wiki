@@ -170,6 +170,12 @@ Yet there is a better way to look for all your histories. This is what the ![ref
 
 ![History list](http://galaxyproject.org/galaxy101/multiHistoryView.png)
 
+Here, the current history is on the left (**Galaxy 101 (2015)**) and your (or mine in this case) other histories are displayed to the right of the current history. These can be ordered in a variety of ways by clicking the **...** button:
+
+![History list](http://galaxyproject.org/galaxy101/orderingHistories.png)
+
+
+
 
 
 
