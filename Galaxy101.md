@@ -143,6 +143,23 @@ this adds the seventh dataset to the history:
 
 The best way to learn about these exons is to look at their genomic surrounding. There is really no better way to do this than using genome browsers. Because this analysis was performed on "standard" human genome (`hg38` in this case), you have two choices - [UCSC Genome Browser](http://genomes.ucsc.edu) and [IGV](https://www.broadinstitute.org/igv/):
 
+http://galaxy.psu.edu/galaxy101/browsers.png
+
+For example, clicking on **display at UCSC main** will show something like this:
+
+http://galaxy.psu.edu/galaxy101/ucsc.png
+
+## 3. Understanding histories
+In Galaxy your analyses live in histories such as this one:
+
+http://galaxy.psu.edu/galaxy101/seventhHistoryItem.png
+
+Histories can be very large, you can have as many histories as you want, and all history behavior is controlled by the **Options** button on the top of the History pane:
+
+http://galaxyproject.org/galaxy101/historyDetail.png
+
+
+
 
 
 
