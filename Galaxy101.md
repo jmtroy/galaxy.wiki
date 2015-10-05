@@ -235,6 +235,11 @@ Finally let's rename the workflow's output. For this:
 
 ![Top 5](http://galaxy.psu.edu/galaxy101/top5.png)
 
+### 4.5. Save! It is important...
+Now let's save the changes we've made by clicking ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) and selecting Save:
+
+![wfSave](http://galaxy.psu.edu/galaxy101/wfSave.png)
+
 
 
 
