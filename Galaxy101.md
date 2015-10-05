@@ -216,7 +216,9 @@ Once you do this the representation of the workflow in the bottom right corner o
 ### 4.3. Renaming inputs
 Right now both inputs to the workflow look exactly the same. This is a problem as will be very confusing which input should be **Exons** and which should be **SNPs**:
 
-http://galaxy.psu.edu/galaxy101/namingInputs1.png
+![Naming inputs 1](http://galaxy.psu.edu/galaxy101/namingInputs1.png)
+
+One the image above you will see that the top input dataset (the one with the blue border) connects to the Join tool first, so it must correspond to the exon data. If you click on this box (in the image above it is already clicked on because it is outlined with the blue border) you will be able to rename the dataset in the right pane:
 
 
 
