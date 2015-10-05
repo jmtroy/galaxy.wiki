@@ -227,10 +227,12 @@ Then click on the second input dataset and rename it "Features" (this would make
 ![Rename features](http://galaxy.psu.edu/galaxy101/renameFeatures.png)
 
 ### 4.4. Renaming outputs
-Finally let's rename the workflow's output. For this click on the last dataset (**Compare two Queries**) and in the Edit Step Actions dialogue box select "Rename Dataset"
+Finally let's rename the workflow's output. For this:
+
+* click on the last dataset (**Compare two Queries**)
+* scroll down the rightmost pane and click on ![add action](http://galaxy.psu.edu/galaxy101/addAction.png)
 
 ![Top 5](http://galaxy.psu.edu/galaxy101/top5.png)
-
 
 
 
