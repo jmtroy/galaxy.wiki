@@ -231,6 +231,7 @@ Finally let's rename the workflow's output. For this:
 
 * click on the last dataset (**Compare two Queries**)
 * scroll down the rightmost pane and click on ![add action](http://galaxy.psu.edu/galaxy101/addAction.png)
+* Type `Top 5 Exons` in the **Rename dataset** text box:
 
 ![Top 5](http://galaxy.psu.edu/galaxy101/top5.png)
 
