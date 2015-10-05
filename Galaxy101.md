@@ -218,13 +218,19 @@ Right now both inputs to the workflow look exactly the same. This is a problem a
 
 ![Naming inputs 1](http://galaxy.psu.edu/galaxy101/namingInputs1.png)
 
-One the image above you will see that the top input dataset (the one with the blue border) connects to the Join tool first, so it must correspond to the exon data. If you click on this box (in the image above it is already clicked on because it is outlined with the blue border) you will be able to rename the dataset in the right pane:
+One the image above you will see that the top input dataset (the one with the blue border) connects to the **Join tool** first, so it must correspond to the exon data. If you click on this box (in the image above it is already clicked on because it is outlined with the blue border) you will be able to rename the dataset in the right pane:
 
 ![Rename Exons](http://galaxy.psu.edu/galaxy101/renameExons.png)
 
 Then click on the second input dataset and rename it "Features" (this would make this workflow a bit more generic, which will be useful later in this tutorial):
 
 ![Rename features](http://galaxy.psu.edu/galaxy101/renameFeatures.png)
+
+### 4.4. Renaming outputs
+Finally let's rename the workflow's output. For this click on the last dataset (**Compare two Queries**) and in the Edit Step Actions dialogue box select "Rename Dataset"
+
+![Top 5](http://galaxy.psu.edu/galaxy101/top5.png)
+
 
 
 
