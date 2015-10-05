@@ -194,13 +194,13 @@ The center pane will change as shown below and you will be able to choose which 
 
 once you click **Create Workflow** you will get the following message: "Workflow 'galaxy101-2015' created from current history. You can **edit** or **run** the workflow". 
 
-## 4.1. Opening workflow editor
+### 4.1. Opening workflow editor
 
 Let's click **edit** (if you click something else and the message in the center page disappears, you can always access all your workflows including the one you just created using the **Workflow** link on top of Galaxy interface). This will open Galaxy's workflow editor (to get this view I clicked the arrow at the lower left corner of the screen, which collapsed the tool pane of the Galaxy interface). It will allow you to examine and change settings of this workflow as shown below. Note that the box corresponding to the **Select First** tool is selected (highlighted with the blueish border) and you can see parameters of this tool on the right pane. This is how you can view and change parameters of all tools involved in the workflow:
 
 ![Workflow editor](http://galaxy.psu.edu/galaxy101/wfEditor.png)
 
-## 4.2. Hiding intermediate steps
+### 4.2. Hiding intermediate steps
 Among multiple things you can do with workflows I will just mention one. When workflow is executed one is usually interested in the final product and not in the intermediate steps. These steps can be hidden by mousing over a small asterisk in the lower right corner of every tool:
 
 ![Hide step](http://galaxy.psu.edu/galaxy101/hideStep.png)
@@ -212,6 +212,13 @@ Yet there is a catch. In a newly created workflow all steps are hidden by defaul
 Once you do this the representation of the workflow in the bottom right corner of the editor will change with the last step becoming orange. This means that this is the only step, which will generate a dataset visible in the history:
 
 ![Workflow Overview](http://galaxy.psu.edu/galaxy101/workflowOverview.png)
+
+### 4.3. Renaming inputs
+Right now both inputs to the workflow look exactly the same. This is a problem as will be very confusing which input should be **Exons** and which should be **SNPs**:
+
+http://galaxy.psu.edu/galaxy101/namingInputs1.png
+
+
 
 
 
