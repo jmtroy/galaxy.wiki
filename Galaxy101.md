@@ -292,6 +292,9 @@ The two histories and the workflow described in this page are accessible directl
 * History [**Exons vs. Repeats**](https://usegalaxy.org/u/aun1/h/exons-vs-repeats-2015)
 * Workflow [**Galaxy 101-2015**](https://usegalaxy.org/u/aun1/w/galaxy101-2015)
 
+## 7. If things don't work...
+...you need to complain. Use [Galaxy's BioStar Channel](https://usegalaxy.org/biostar/biostar_redirect) to do this. 
+
 ## The End
 
 
