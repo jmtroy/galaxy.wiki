@@ -278,17 +278,19 @@ At this point you will have two items in your history - one with exons and one w
 
 Once workflow has started you will initially be able to see all its steps. Note that you are joining all exons with all repeats, so naturally this will take some time:
 
-http://galaxy.psu.edu/galaxy101/launchedWorkflow.png
+![Launched workflow](http://galaxy.psu.edu/galaxy101/launchedWorkflow.png)
 
 ### 5.4. Get coffee
-As we mentioned above this will take some time, so go get coffee. Eventially you will see this:
+As we mentioned above this will take some time, so go get coffee. At last you will see this:
 
 ![Final view](http://galaxy.psu.edu/galaxy101/final.png)
 
+## 6. We did not fake this:
+The two histories and the workflow described in this page are accessible directly from this page below:
 
-
-
-
+* History [**Galaxy 101 (2015)**](https://usegalaxy.org/u/aun1/h/galaxy-101-2015)
+* History [**Exons vs. Repeats**](https://usegalaxy.org/u/aun1/h/exons-vs-repeats-2015)
+* Workflow [**Galaxy 101-2015**](https://usegalaxy.org/u/aun1/w/galaxy101-2015)
 
 
 
