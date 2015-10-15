@@ -245,7 +245,53 @@ Now that we have a workflow, let's do something grand like, for example, finding
 
 ### 5.0. Create a new history
 
-First go back into analysis view by clicking ![analysis view](http://galaxyproject.org/galaxy101/analyzeView.png) Before we start let's create a new history by clicking ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) and selecting Create New:
+First go back into analysis view by clicking **Analyze Data** on top of the Galaxy's interface. Now let's create a new history by clicking ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) and selecting **Create New**:
+
+![Create new history](http://galaxy.psu.edu/galaxy101/createNewHistory.png)
+
+### 5.1. Get Exons
+Now let's get coding exons for the entire genome by going to **Get Data -> UCSC Main** and setting up parameters as shown below. Note that this time `region` radio button is set to **genome**:
+
+![Get all genes](http://galaxy.psu.edu/galaxy101/getAllGenes.png)
+
+Click **get output** and you will get the next page (if it looks different from the image below, go back and make sure `output format` is set to **BED - browser extensible format**):
+
+![Get exons](http://galaxy.psu.edu/galaxy101/ucscGenes2.png)
+
+Choose **Coding exons** and click **Send query to Galaxy**.
+
+## 5.2. Get Repeats
+Go again to **Get Data -> UCSC Main** and make sure the following settings are selected (in particular `group` = **Repeats** and `track` = **RepeatMasker**):
+
+![All repeats](http://galaxy.psu.edu/galaxy101/allRepeats.png)
+
+Click **get output** and you will get the next page (if it looks different from the image below, go back and make sure `output format` is set to **BED - browser extensible format**):
+
+![All repeats 2](http://galaxy.psu.edu/galaxy101/allRepeats2.png)
+
+Select **Whole gene** and click **Send Query to Galaxy**.
+
+### 5.3. Start the Workflow
+At this point you will have two items in your history - one with exons and one with repeats. These datasets are large (especially repeats) and it will take some time for them to become green. Luckily you do not have to wait as Galaxy will automatically start jobs once uploads have ended. So nothing stops us from starting the workflow we have created. First, click on the **Workflow link** at the top of Galaxy interface, mouse over **galaxy101-2015**, click, and select **Run**. Center pane will change to allow you launching the workflow. Select appropriate datasets for `Repeats` and `Exon` inputs as shown below, scroll down, and click Run workflow:
+
+![Launch workflow](http://galaxy.psu.edu/galaxy101/launchWorkflow.png)
+
+Once workflow has started you will initially be able to see all its steps. Note that you are joining all exons with all repeats, so naturally this will take some time:
+
+http://galaxy.psu.edu/galaxy101/launchedWorkflow.png
+
+### 5.4. Get coffee
+As we mentioned above this will take some time, so go get coffee. Eventially you will see this:
+
+![Final view](http://galaxy.psu.edu/galaxy101/final.png)
+
+
+
+
+
+
+
+
 
 
 
