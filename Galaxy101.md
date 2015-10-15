@@ -240,7 +240,12 @@ Now let's save the changes we've made by clicking ![cog](http://galaxyproject.or
 
 ![wfSave](http://galaxy.psu.edu/galaxy101/wfSave.png)
 
+## 5. Run workflow on whole genome data
+Now that we have a workflow, let's do something grand like, for example, finding exons with the highest number of repetitive elements across the entire human genome. 
 
+### 5.0. Create a new history
+
+First go back into analysis view by clicking ![analysis view](http://galaxyproject.org/galaxy101/analyzeView.png) Before we start let's create a new history by clicking ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) and selecting Create New:
 
 
 
