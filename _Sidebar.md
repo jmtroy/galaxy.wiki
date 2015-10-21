@@ -1,0 +1,3 @@
+- https://github.com/nekrut/galaxy/wiki/Galaxy101-1#what-are-we-trying-to-do
+- https://github.com/nekrut/galaxy/wiki/Galaxy101-1#0-organizing-your-windows-and-setting-up-galaxy-account
+- https://github.com/nekrut/galaxy/wiki/Galaxy101-1#00-getting-your-display-sorted-out
