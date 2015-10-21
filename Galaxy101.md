@@ -1,4 +1,4 @@
-# Galaxy 101: The first thing you should try
+# Galaxy 101-1: The first thing you should try
 
 In this very simple example we will introduce you to bare basics of Galaxy:
 
