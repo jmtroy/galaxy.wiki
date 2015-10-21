@@ -231,11 +231,14 @@ Finally let's rename the workflow's output. For this:
 
 * click on the last dataset (**Compare two Queries**)
 * scroll down the rightmost pane and click on ![add action](http://galaxy.psu.edu/galaxy101/addAction.png)
-* Type `Top 5 Exons` in the **Rename dataset** text box:
+* Type `Top Exons` in the **Rename dataset** text box:
 
 ![Top 5](http://galaxy.psu.edu/galaxy101/top5.png)
 
-### 4.5. Save! It is important...
+### 4.5. Setting parameters "at runtime"
+What we are trying to do here is do design a generic workflow. This means that time to time you will need to change parameters within this workflow. For instance, in this tutorial we were selecting 5 exons containing the highest number of SNPs. But what if you need to select 10? Thus it makes sense to leave these types of parameters adjustable. 
+
+### 4.6. Save! It is important...
 Now let's save the changes we've made by clicking ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) and selecting Save:
 
 ![wfSave](http://galaxy.psu.edu/galaxy101/wfSave.png)
