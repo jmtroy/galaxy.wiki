@@ -174,8 +174,7 @@ Here, the current history is on the left (**Galaxy 101 (2015)**) and your (or mi
 
 You can also scroll sideways using trackpad gestures, move datasets across histories by simply clicking and dragging, and search for histories and individual datasets. This interface also allows you to switch to any existing history (i.e., making it current). Click **Done** once you're done.
 
-## Continue to [Galaxy 101-2](https://github.com/nekrut/galaxy/wiki/Galaxy101-2)
-
+## :arrow_right: Continue to [Galaxy 101-2](https://github.com/nekrut/galaxy/wiki/Galaxy101-2)
 
 
 
