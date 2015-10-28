@@ -54,7 +54,7 @@ Finally let's rename the workflow's output. For this:
 * scroll down the rightmost pane and click on ![add action](http://galaxy.psu.edu/galaxy101/addAction.png)
 * Type `Top Exons` in the **Rename dataset** text box:
 
-![Top 5](http://galaxy.psu.edu/galaxy101/top5.png)
+![Top exons](http://galaxy.psu.edu/galaxy101/topExons.png)
 
 ### 4.5. Setting parameters "at runtime"
 What we are trying to do here is do design a generic workflow. This means that time to time you will need to change parameters within this workflow. For instance, in this tutorial we were selecting 5 exons containing the highest number of SNPs. But what if you need to select 10? Thus it makes sense to leave these types of parameters adjustable. To do this: 
