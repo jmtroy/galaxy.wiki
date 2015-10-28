@@ -5,7 +5,6 @@ In this very simple example we will introduce you to bare basics of Galaxy:
 * Getting data from UCSC
 * Performing simple data manipulation
 * Understanding Galaxy's History system
-* You can watch a step-by-step explanation of this entire tutorial here.
 
 ## What are we trying to do?
 
