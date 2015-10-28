@@ -133,4 +133,4 @@ From there you can import histories and workflows to make them your own. For exa
 ## 7. If things don't work...
 ...you need to complain. Use [Galaxy's BioStar Channel](https://usegalaxy.org/biostar/biostar_redirect) to do this. 
 
-## The End
+## :clap: The End
