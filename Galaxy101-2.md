@@ -63,9 +63,11 @@ First, select a tool in which you want to set parameters at runtime (`Select fir
 
 ![runtime Tool Selection](http://galaxy.psu.edu/galaxy101/runtimeTool.png)
 
-Next, select parameter you would like to set at runtime. To do this just hover over the ![paramSymbol](http://galaxy.psu.edu/galaxy101/paramSymbol.png) so it looks like this:
+Next, select parameter you would like to set at runtime. To do this just hover over the ![paramSymbol](http://galaxy.psu.edu/galaxy101/paramSymbol.png) icon so it looks like this:
 
 ![runtime Param Selection](http://galaxy.psu.edu/galaxy101/runtimeParam.png)
+
+and click! Your parameter will now be set at runtime.
 
 ### 4.6. Save! It is important...
 Now let's save the changes we've made by clicking ![cog](http://galaxyproject.org/galaxy101/fa-cog.png) and selecting Save:
