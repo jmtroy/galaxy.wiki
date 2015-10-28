@@ -1,5 +1,6 @@
 # Galaxy 101-2: Getting to know workflows
 
+## 4. Creating and editing a workflow
 ### 4.0. Extracting a workflow
 Lets take a look at the history again:
 
