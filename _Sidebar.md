@@ -12,7 +12,7 @@
  * 2.3. [Selecting top five](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#23-selecting-top-five)
  * 2.4. [Recovering exon info and displaying data in genome browsers](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#24-recovering-exon-info-and-displaying-data-in-genome-browsers)
 - 3. [Understanding histories](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#3-understanding-histories)
-- 4. [Creating and editing workflow](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#4-creating-and-editing-a-workflow)
+- 4. [Creating and editing workflows](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#4-creating-and-editing-a-workflow)
  * 4.0. [Extracting workflow](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#40-extracting-a-workflow)
  * 4.1. [Opening workflow editor](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#41-opening-workflow-editor)
  * 4.2. [Handling intermediate steps](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#42-hiding-intermediate-steps)
