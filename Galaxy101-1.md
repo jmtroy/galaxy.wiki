@@ -48,7 +48,7 @@ here make sure **Create one BED record per:** is set to "Coding Exons" and click
 
 ![First history item](http://galaxy.psu.edu/galaxy101/firstHistoryItem.png)
 
-##1.1. Getting SNPs
+### 1.1. Getting SNPs
 
 Now is the time to obtain SNP data. This is done almost exactly the same way. First thing we will do is to again click on **Get Data -> UCSC Main**:
 
@@ -96,7 +96,7 @@ which will contain the following data (showing just one row):
 
 Let's take a look at this dataset. The first six columns correspond to exons. The last six correspond to SNPs. You can see that exon with ID `uc011agd.3_cds_0_0_chr22_15528159_f` contains four SNPs with IDs rs567527834, rs200358901, rs545236550, and rs200562384. 
 
-## 2.1. Counting the number of SNPs per exon
+### 2.1. Counting the number of SNPs per exon
 Above we've seen that exon `uc011agd.3_cds_0_0_chr22_15528159_f` is repeated four times in the above dataset. Thus we can easily compute the number of SNPs per exon by simply counting the number of repetitions of name for each exon. This can be easily done with the **Join, Subtract, and Group -> Group** tool:
 
 ![Group](http://galaxy.psu.edu/galaxy101/group1.png)
