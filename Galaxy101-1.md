@@ -110,7 +110,7 @@ click **Execute**. Your history will look like this:
 
 if you look at the above image you will see that the result of grouping (dataset #4) contains two columns. This first contains the exon name while the second shows the number of times this name has been repeated in dataset #3. 
 
-## 2.3. Sorting exons by SNP count
+### 2.2. Sorting exons by SNP count
 To see which exon has the highest number of SNPs we can simply sort the dataset #4 on the second column in descending order. This is done with **Filter and Sort -> Sort**:
 
 ![Sort](http://galaxy.psu.edu/galaxy101/sort.png)
